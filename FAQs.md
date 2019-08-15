@@ -6,4 +6,5 @@ __**How can I have Process Assassin run every time my computer starts?**__
 
 __**I'm using the names of process in Task Manager, but they aren't being killed. What's up?**__
 
-Task Manager enriches the process names. To view the currently running raw process names run `ProcessAssassin viewCurrent`
+Task Manager enriches the process names. 
+To view the currently running raw process names run `ProcessAssassin viewCurrent`
